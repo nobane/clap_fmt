@@ -1,0 +1,7 @@
+**/.dev
+**/.tmp
+**/.trash
+**/.backup
+**/.rawchat
+
+**/target
