@@ -1,9 +1,9 @@
 [package]
 name = "clap_fmt"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 authors = ["nobane"]
-description = "Evaluate dot notation and arbitrary expressions in format! macros"
+description = "Serialize a clap arg parser into the command-line arguments."
 license = "MIT"
 readme = "README.md"
 repository = "https://github.com/nobane/clap_fmt"
