@@ -22,9 +22,9 @@ serde = { version = "1", features = ["derive"] }
 ```rust
 use clap::Parser;
 use clap_fmt::FmtArgs as _;
-use serde::{ Serialize};
+use serde::Serialize;
 
-#[derive(Parser, Debug, Serialize, )]
+#[derive(Parser, Debug, Serialize)]
 #[command(name = "myapp")]
 struct Cli {
     #[arg(short, long)]
